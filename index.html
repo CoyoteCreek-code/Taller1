@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>mi portafolio</title>
+  <meta name="description" content="Portafolio personal de [Tu Nombre]. Proyectos, habilidades y contacto." />
+  <style>
+    :root { --bg:#0f172a; --card:#111827; --txt:#e5e7eb; --muted:#9ca3af; --brand:#60a5fa; }
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Helvetica,Arial;color:var(--txt);background:linear-gradient(180deg,#0b1020,#0f172a)}
+    .wrap{max-width:1100px;margin:auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0}
+    .logo{font-weight:800;letter-spacing:.5px}
+    nav a{color:var(--muted);text-decoration:none;margin-left:16px}
+    nav a:hover{color:var(--txt)}
+    .hero{display:grid;place-items:center;padding:96px 0;text-align:center;border-radius:24px;background:radial-gradient(1200px 400px at 50% 0%,rgba(96,165,250,.12),transparent)}
+    .hero h1{font-size:clamp(28px,5vw,46px);margin:0 0 12px;font-weight:900}
+    .hero p{max-width:720px;margin:0 auto 20px;color:var(--muted);font-size:clamp(14px,2.5vw,18px)}
+    .btn{display:inline-block;padding:12px 18px;border-radius:12px;border:1px solid #334155;text-decoration:none;color:var(--txt)}
+    .btn.primary{background:linear-gradient(90deg,#2563eb,#60a5fa)}
+    section{margin:56px 0}
+    .card{background:var(--card);border:1px solid #1f2937;border-radius:20px;padding:24px}
+    footer{padding:28px 0;color:var(--muted);text-align:center;border-top:1px solid #1f2937;margin-top:64px}
+    img{max-width:100%;height:auto;border-radius:16px}
+    .grid{display:grid;gap:20px}
+    @media(min-width:800px){ .grid.cols-2{grid-template-columns:1fr 1fr} }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">Nicolas Muñoz</div>
+      <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#sobre-mi">Presentación</a>
+        <a href="#portfolio">Portafolio</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </header>
+
+    <!-- Banner/Hero con TÍTULO PRINCIPAL -->
+    
+
+
+    <!-- Aún no hay presentación ni imagen de portafolio ni CTA de contacto extendida (se agregan en commits siguientes) -->
+
+    <footer>© <span id="y"></span> Nicolas. Todos los derechos reservados.</footer>
+  </div>
+  <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>
